@@ -1,0 +1,38 @@
+{
+  "name": "@epheos/audio-canvas",
+  "version": "1.0.0",
+  "description": "Zero-dependency Web Audio Synthesizer, 60fps Canvas Visualizers (Equalizer Bars, Blocks, Pulsing Aura, Waves, Oscilloscope), and Decibel SPL Meter.",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "web-audio",
+    "synthesizer",
+    "audio-visualizer",
+    "canvas-visualizer",
+    "decibel-meter",
+    "adsr-envelope",
+    "sound-processing",
+    "epheos"
+  ],
+  "author": "Epheos",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.7"
+  }
+}
