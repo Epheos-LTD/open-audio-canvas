@@ -29,6 +29,14 @@
   ],
   "author": "Epheos",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Epheos-LTD/open-audio-canvas.git"
+  },
+  "homepage": "https://github.com/Epheos-LTD/open-audio-canvas#readme",
+  "bugs": {
+    "url": "https://github.com/Epheos-LTD/open-audio-canvas/issues"
+  },
   "devDependencies": {
     "tsup": "^8.4.0",
     "tsx": "^4.19.3",

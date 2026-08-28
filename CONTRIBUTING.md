@@ -6,7 +6,7 @@ We welcome contributions, bug fixes, visualizer renderers, and synthesis enhance
 
 1. Clone and install dependencies:
    ```bash
-   git clone https://github.com/epheos/open-audio-canvas.git
+   git clone https://github.com/Epheos-LTD/open-audio-canvas.git
    cd open-audio-canvas
    npm install
    ```
